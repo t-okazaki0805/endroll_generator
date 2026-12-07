@@ -1,0 +1,47 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# MoviePy cache/output
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.webm
+*.gif
+*.log
+
+# Images
+# image/
+
+# Env
+.env
+.venv/
+venv/
+ENV/
+
+# Private / Local data
+credits_data.py
+
+# Others
+*.bak
+*.swp
+*.swo
+
+# 画像・音楽フォルダの中身は無視し、空フォルダ用の .gitkeep だけ追跡する
+/image/*
+!/image/.gitkeep
+/music/*
+!/music/.gitkeep
